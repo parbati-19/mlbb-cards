@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+.title {
+  font-family: "Noto Serif", sans-serif;
+  font-weight: bolder;
+  white-space: nowrap;
+  background: -webkit-radial-gradient(
+    circle,
+    rgba(253, 29, 29, 1) 50%,
+    rgba(252, 176, 69, 1) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ml-card-container {
+  display: flex;
+  justify-content: space-around;
+  background-image: url("img/Mobile_Legends_Bang_Bang_2025_logo.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.ml-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  width: 300px;
+  text-align: center;
+  background-color: #203f6c;
+  box-shadow: 1px 2px 20px 16px rgba(128, 123, 123, 0.75);
+  -webkit-box-shadow: 1px 2px 20px 16px rgba(215, 208, 208, 0.75);
+  -moz-box-shadow: 1px 2px 20px 16px rgba(18, 15, 15, 0.75);
+}
+
+.ml-card img {
+  max-width: 100%;
+  border-radius: 4px;
+}
+
+.ml-card h2 {
+  font-size: 24px;
+  margin: 12px 0 8px;
+  background: -webkit-radial-gradient(
+    circle,
+    rgba(253, 29, 29, 1) 50%,
+    rgba(252, 176, 69, 1) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ml-card h2 img{
+  width: 28px;
+  height: 28px;
+}
+
+.ml-card .role {
+  font-size: 18px;
+  color: #f0f0f0;
+}
+.ml-card .role img {
+  width: 14px;
+  height: 14px;
+  margin-right: 4px;
+}
+
+.ml-card .description {
+  font-size: 12px;
+  color: #f0f0f0;
+}
+
+.ml-card button {
+  margin-top: 12px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.ml-card button:hover {
+  background-color: #0056b3;
+}
